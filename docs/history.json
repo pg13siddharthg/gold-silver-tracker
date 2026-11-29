@@ -4169,142 +4169,21 @@
   "sent": [
    "summary"
   ],
+  "gold_24k_10g": 126066.99,
+  "gold_22k_10g": 115477.36,
+  "silver_1kg": 150180.72,
+  "gold_spot_10g": 109623.47,
+  "silver_spot_kg": 130591.93,
+  "fetched_at": "2026-11-29T18:14:59+00:00",
+  "source": "xaus.com live"
+ },
+ {
+  "date": "2026-11-30",
+  "alerts": [],
+  "sent": [],
   "points": [
    {
     "t": "00:58",
-    "gold_24k_10g": 125473.83,
-    "silver_1kg": 148609.14,
-    "gold_spot_10g": 109107.68,
-    "silver_spot_kg": 129225.34
-   },
-   {
-    "t": "01:52",
-    "gold_24k_10g": 125473.83,
-    "silver_1kg": 148609.14,
-    "gold_spot_10g": 109107.68,
-    "silver_spot_kg": 129225.34
-   },
-   {
-    "t": "02:48",
-    "gold_24k_10g": 125473.83,
-    "silver_1kg": 148609.14,
-    "gold_spot_10g": 109107.68,
-    "silver_spot_kg": 129225.34
-   },
-   {
-    "t": "03:46",
-    "gold_24k_10g": 125473.83,
-    "silver_1kg": 148609.14,
-    "gold_spot_10g": 109107.68,
-    "silver_spot_kg": 129225.34
-   },
-   {
-    "t": "04:45",
-    "gold_24k_10g": 125473.83,
-    "silver_1kg": 148609.14,
-    "gold_spot_10g": 109107.68,
-    "silver_spot_kg": 129225.34
-   },
-   {
-    "t": "05:44",
-    "gold_24k_10g": 125473.83,
-    "silver_1kg": 148609.14,
-    "gold_spot_10g": 109107.68,
-    "silver_spot_kg": 129225.34
-   },
-   {
-    "t": "07:19",
-    "gold_24k_10g": 125431.25,
-    "silver_1kg": 148558.71,
-    "gold_spot_10g": 109070.65,
-    "silver_spot_kg": 129181.48
-   },
-   {
-    "t": "08:54",
-    "gold_24k_10g": 125431.25,
-    "silver_1kg": 148558.71,
-    "gold_spot_10g": 109070.65,
-    "silver_spot_kg": 129181.48
-   },
-   {
-    "t": "10:05",
-    "gold_24k_10g": 125431.25,
-    "silver_1kg": 148558.71,
-    "gold_spot_10g": 109070.65,
-    "silver_spot_kg": 129181.48
-   },
-   {
-    "t": "11:52",
-    "gold_24k_10g": 125431.25,
-    "silver_1kg": 148558.71,
-    "gold_spot_10g": 109070.65,
-    "silver_spot_kg": 129181.48
-   },
-   {
-    "t": "13:18",
-    "gold_24k_10g": 125431.25,
-    "silver_1kg": 148558.71,
-    "gold_spot_10g": 109070.65,
-    "silver_spot_kg": 129181.48
-   },
-   {
-    "t": "14:53",
-    "gold_24k_10g": 125431.25,
-    "silver_1kg": 148558.71,
-    "gold_spot_10g": 109070.65,
-    "silver_spot_kg": 129181.48
-   },
-   {
-    "t": "15:55",
-    "gold_24k_10g": 125431.25,
-    "silver_1kg": 148558.71,
-    "gold_spot_10g": 109070.65,
-    "silver_spot_kg": 129181.48
-   },
-   {
-    "t": "16:52",
-    "gold_24k_10g": 125431.25,
-    "silver_1kg": 148558.71,
-    "gold_spot_10g": 109070.65,
-    "silver_spot_kg": 129181.48
-   },
-   {
-    "t": "17:51",
-    "gold_24k_10g": 126066.99,
-    "silver_1kg": 150180.72,
-    "gold_spot_10g": 109623.47,
-    "silver_spot_kg": 130591.93
-   },
-   {
-    "t": "19:07",
-    "gold_24k_10g": 126066.99,
-    "silver_1kg": 150180.72,
-    "gold_spot_10g": 109623.47,
-    "silver_spot_kg": 130591.93
-   },
-   {
-    "t": "20:44",
-    "gold_24k_10g": 126066.99,
-    "silver_1kg": 150180.72,
-    "gold_spot_10g": 109623.47,
-    "silver_spot_kg": 130591.93
-   },
-   {
-    "t": "21:49",
-    "gold_24k_10g": 126066.99,
-    "silver_1kg": 150180.72,
-    "gold_spot_10g": 109623.47,
-    "silver_spot_kg": 130591.93
-   },
-   {
-    "t": "22:48",
-    "gold_24k_10g": 126066.99,
-    "silver_1kg": 150180.72,
-    "gold_spot_10g": 109623.47,
-    "silver_spot_kg": 130591.93
-   },
-   {
-    "t": "23:44",
     "gold_24k_10g": 126066.99,
     "silver_1kg": 150180.72,
     "gold_spot_10g": 109623.47,
@@ -4316,7 +4195,7 @@
   "silver_1kg": 150180.72,
   "gold_spot_10g": 109623.47,
   "silver_spot_kg": 130591.93,
-  "fetched_at": "2026-11-29T18:14:59+00:00",
+  "fetched_at": "2026-11-29T19:28:33+00:00",
   "source": "xaus.com live"
  }
 ]
