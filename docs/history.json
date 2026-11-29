@@ -4230,6 +4230,13 @@
     "silver_1kg": 148558.71,
     "gold_spot_10g": 109070.65,
     "silver_spot_kg": 129181.48
+   },
+   {
+    "t": "11:52",
+    "gold_24k_10g": 125431.25,
+    "silver_1kg": 148558.71,
+    "gold_spot_10g": 109070.65,
+    "silver_spot_kg": 129181.48
    }
   ],
   "gold_24k_10g": 125431.25,
@@ -4237,7 +4244,7 @@
   "silver_1kg": 148558.71,
   "gold_spot_10g": 109070.65,
   "silver_spot_kg": 129181.48,
-  "fetched_at": "2026-11-29T04:35:03+00:00",
+  "fetched_at": "2026-11-29T06:22:21+00:00",
   "source": "xaus.com live"
  }
 ]
