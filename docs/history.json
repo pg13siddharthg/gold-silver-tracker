@@ -4197,7 +4197,8 @@
    "08:05 \u00b7 Gold 24K down 1.74% today"
   ],
   "sent": [
-   "gold:daily_drop"
+   "gold:daily_drop",
+   "summary"
   ],
   "points": [
    {
@@ -4241,14 +4242,21 @@
     "silver_1kg": 149348.06,
     "gold_spot_10g": 108681.74,
     "silver_spot_kg": 129867.88
+   },
+   {
+    "t": "14:33",
+    "gold_24k_10g": 125538.38,
+    "silver_1kg": 151148.18,
+    "gold_spot_10g": 109163.81,
+    "silver_spot_kg": 131433.2
    }
   ],
-  "gold_24k_10g": 124984.0,
-  "gold_22k_10g": 114485.35,
-  "silver_1kg": 149348.06,
-  "gold_spot_10g": 108681.74,
-  "silver_spot_kg": 129867.88,
-  "fetched_at": "2026-12-01T05:41:52+00:00",
+  "gold_24k_10g": 125538.38,
+  "gold_22k_10g": 114993.16,
+  "silver_1kg": 151148.18,
+  "gold_spot_10g": 109163.81,
+  "silver_spot_kg": 131433.2,
+  "fetched_at": "2026-12-01T09:03:04+00:00",
   "source": "xaus.com live"
  }
 ]
