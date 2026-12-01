@@ -4193,8 +4193,12 @@
  },
  {
   "date": "2026-12-01",
-  "alerts": [],
-  "sent": [],
+  "alerts": [
+   "08:05 \u00b7 Gold 24K down 1.74% today"
+  ],
+  "sent": [
+   "gold:daily_drop"
+  ],
   "points": [
    {
     "t": "01:08",
@@ -4223,14 +4227,21 @@
     "silver_1kg": 148429.42,
     "gold_spot_10g": 108955.3,
     "silver_spot_kg": 129069.06
+   },
+   {
+    "t": "08:05",
+    "gold_24k_10g": 123901.2,
+    "silver_1kg": 147134.64,
+    "gold_spot_10g": 107740.18,
+    "silver_spot_kg": 127943.17
    }
   ],
-  "gold_24k_10g": 125298.6,
-  "gold_22k_10g": 114773.52,
-  "silver_1kg": 148429.42,
-  "gold_spot_10g": 108955.3,
-  "silver_spot_kg": 129069.06,
-  "fetched_at": "2026-12-01T00:22:22+00:00",
+  "gold_24k_10g": 123901.2,
+  "gold_22k_10g": 113493.5,
+  "silver_1kg": 147134.64,
+  "gold_spot_10g": 107740.18,
+  "silver_spot_kg": 127943.17,
+  "fetched_at": "2026-12-01T02:35:06+00:00",
   "source": "xaus.com live"
  }
 ]
