@@ -4285,9 +4285,12 @@
  },
  {
   "date": "2026-12-07",
-  "alerts": [],
+  "alerts": [
+   "19:24 \u00b7 Silver down 2.52% today"
+  ],
   "sent": [
-   "summary"
+   "summary",
+   "silver:daily_drop"
   ],
   "points": [
    {
@@ -4373,14 +4376,21 @@
     "silver_1kg": 157273.71,
     "gold_spot_10g": 112961.08,
     "silver_spot_kg": 136759.75
+   },
+   {
+    "t": "19:24",
+    "gold_24k_10g": 129590.1,
+    "silver_1kg": 155539.53,
+    "gold_spot_10g": 112687.04,
+    "silver_spot_kg": 135251.77
    }
   ],
-  "gold_24k_10g": 129905.24,
-  "gold_22k_10g": 118993.2,
-  "silver_1kg": 157273.71,
-  "gold_spot_10g": 112961.08,
-  "silver_spot_kg": 136759.75,
-  "fetched_at": "2026-12-07T11:35:21+00:00",
+  "gold_24k_10g": 129590.1,
+  "gold_22k_10g": 118704.53,
+  "silver_1kg": 155539.53,
+  "gold_spot_10g": 112687.04,
+  "silver_spot_kg": 135251.77,
+  "fetched_at": "2026-12-07T13:54:14+00:00",
   "source": "xaus.com live"
  }
 ]
