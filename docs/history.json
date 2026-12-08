@@ -4353,14 +4353,21 @@
     "silver_1kg": 157270.12,
     "gold_spot_10g": 112992.52,
     "silver_spot_kg": 136756.63
+   },
+   {
+    "t": "11:01",
+    "gold_24k_10g": 129452.38,
+    "silver_1kg": 157060.78,
+    "gold_spot_10g": 112567.28,
+    "silver_spot_kg": 136574.59
    }
   ],
-  "gold_24k_10g": 129941.4,
-  "gold_22k_10g": 119026.32,
-  "silver_1kg": 157270.12,
-  "gold_spot_10g": 112992.52,
-  "silver_spot_kg": 136756.63,
-  "fetched_at": "2026-12-08T03:34:55+00:00",
+  "gold_24k_10g": 129452.38,
+  "gold_22k_10g": 118578.38,
+  "silver_1kg": 157060.78,
+  "gold_spot_10g": 112567.28,
+  "silver_spot_kg": 136574.59,
+  "fetched_at": "2026-12-08T05:31:33+00:00",
   "source": "xaus.com live"
  }
 ]
