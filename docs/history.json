@@ -4383,6 +4383,13 @@
     "silver_1kg": 154936.01,
     "gold_spot_10g": 112495.27,
     "silver_spot_kg": 134726.97
+   },
+   {
+    "t": "15:09",
+    "gold_24k_10g": 129369.56,
+    "silver_1kg": 154936.01,
+    "gold_spot_10g": 112495.27,
+    "silver_spot_kg": 134726.97
    }
   ],
   "gold_24k_10g": 129369.56,
@@ -4390,7 +4397,7 @@
   "silver_1kg": 154936.01,
   "gold_spot_10g": 112495.27,
   "silver_spot_kg": 134726.97,
-  "fetched_at": "2026-12-10T07:15:51+00:00",
+  "fetched_at": "2026-12-10T09:39:31+00:00",
   "source": "daily feed (fallback)"
  }
 ]
