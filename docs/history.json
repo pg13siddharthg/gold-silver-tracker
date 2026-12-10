@@ -4349,8 +4349,14 @@
  },
  {
   "date": "2026-12-11",
-  "alerts": [],
-  "sent": [],
+  "alerts": [
+   "03:19 \u00b7 Gold 24K down 1.00% today",
+   "03:19 \u00b7 Silver down 2.26% today"
+  ],
+  "sent": [
+   "gold:daily_drop",
+   "silver:daily_drop"
+  ],
   "points": [
    {
     "t": "01:29",
@@ -4358,14 +4364,21 @@
     "silver_1kg": 150060.97,
     "gold_spot_10g": 110328.76,
     "silver_spot_kg": 130487.8
+   },
+   {
+    "t": "03:19",
+    "gold_24k_10g": 126140.27,
+    "silver_1kg": 147909.9,
+    "gold_spot_10g": 109687.19,
+    "silver_spot_kg": 128617.3
    }
   ],
-  "gold_24k_10g": 126878.07,
-  "gold_22k_10g": 116220.31,
-  "silver_1kg": 150060.97,
-  "gold_spot_10g": 110328.76,
-  "silver_spot_kg": 130487.8,
-  "fetched_at": "2026-12-10T19:59:58+00:00",
+  "gold_24k_10g": 126140.27,
+  "gold_22k_10g": 115544.48,
+  "silver_1kg": 147909.9,
+  "gold_spot_10g": 109687.19,
+  "silver_spot_kg": 128617.3,
+  "fetched_at": "2026-12-10T21:49:35+00:00",
   "source": "xaus.com live"
  }
 ]
