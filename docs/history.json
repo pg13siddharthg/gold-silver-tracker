@@ -4452,161 +4452,33 @@
   "sent": [
    "summary"
   ],
-  "points": [
-   {
-    "t": "00:44",
-    "gold_24k_10g": 123982.26,
-    "silver_1kg": 143313.37,
-    "gold_spot_10g": 107810.66,
-    "silver_spot_kg": 124620.32
-   },
-   {
-    "t": "01:30",
-    "gold_24k_10g": 124119.12,
-    "silver_1kg": 143703.16,
-    "gold_spot_10g": 107929.67,
-    "silver_spot_kg": 124959.27
-   },
-   {
-    "t": "02:42",
-    "gold_24k_10g": 124452.08,
-    "silver_1kg": 143955.1,
-    "gold_spot_10g": 108219.2,
-    "silver_spot_kg": 125178.35
-   },
-   {
-    "t": "03:39",
-    "gold_24k_10g": 124545.02,
-    "silver_1kg": 144336.39,
-    "gold_spot_10g": 108300.01,
-    "silver_spot_kg": 125509.91
-   },
-   {
-    "t": "04:30",
-    "gold_24k_10g": 124545.02,
-    "silver_1kg": 144336.39,
-    "gold_spot_10g": 108300.01,
-    "silver_spot_kg": 125509.91
-   },
-   {
-    "t": "05:29",
-    "gold_24k_10g": 124638.98,
-    "silver_1kg": 144983.23,
-    "gold_spot_10g": 108381.72,
-    "silver_spot_kg": 126072.38
-   },
-   {
-    "t": "07:02",
-    "gold_24k_10g": 124905.37,
-    "silver_1kg": 145267.94,
-    "gold_spot_10g": 108613.37,
-    "silver_spot_kg": 126319.95
-   },
-   {
-    "t": "08:43",
-    "gold_24k_10g": 125351.33,
-    "silver_1kg": 146181.68,
-    "gold_spot_10g": 109001.16,
-    "silver_spot_kg": 127114.5
-   },
-   {
-    "t": "09:43",
-    "gold_24k_10g": 125582.49,
-    "silver_1kg": 146379.42,
-    "gold_spot_10g": 109202.17,
-    "silver_spot_kg": 127286.45
-   },
-   {
-    "t": "10:45",
-    "gold_24k_10g": 125357.13,
-    "silver_1kg": 146089.62,
-    "gold_spot_10g": 109006.2,
-    "silver_spot_kg": 127034.45
-   },
-   {
-    "t": "11:42",
-    "gold_24k_10g": 125456.34,
-    "silver_1kg": 147102.23,
-    "gold_spot_10g": 109092.47,
-    "silver_spot_kg": 127914.98
-   },
-   {
-    "t": "13:06",
-    "gold_24k_10g": 125653.06,
-    "silver_1kg": 147473.86,
-    "gold_spot_10g": 109263.53,
-    "silver_spot_kg": 128238.14
-   },
-   {
-    "t": "14:49",
-    "gold_24k_10g": 125340.76,
-    "silver_1kg": 147334.07,
-    "gold_spot_10g": 108991.97,
-    "silver_spot_kg": 128116.59
-   },
-   {
-    "t": "15:45",
-    "gold_24k_10g": 125553.51,
-    "silver_1kg": 147818.21,
-    "gold_spot_10g": 109176.97,
-    "silver_spot_kg": 128537.57
-   },
-   {
-    "t": "16:41",
-    "gold_24k_10g": 125385.09,
-    "silver_1kg": 147405.67,
-    "gold_spot_10g": 109030.51,
-    "silver_spot_kg": 128178.84
-   },
-   {
-    "t": "17:36",
-    "gold_24k_10g": 125412.35,
-    "silver_1kg": 147397.14,
-    "gold_spot_10g": 109054.22,
-    "silver_spot_kg": 128171.42
-   },
-   {
-    "t": "19:04",
-    "gold_24k_10g": 125375.88,
-    "silver_1kg": 149047.32,
-    "gold_spot_10g": 109022.5,
-    "silver_spot_kg": 129606.36
-   },
-   {
-    "t": "20:44",
-    "gold_24k_10g": 125185.97,
-    "silver_1kg": 147845.48,
-    "gold_spot_10g": 108857.37,
-    "silver_spot_kg": 128561.29
-   },
-   {
-    "t": "21:40",
-    "gold_24k_10g": 125160.74,
-    "silver_1kg": 146943.69,
-    "gold_spot_10g": 108835.43,
-    "silver_spot_kg": 127777.12
-   },
-   {
-    "t": "22:42",
-    "gold_24k_10g": 125740.01,
-    "silver_1kg": 147063.02,
-    "gold_spot_10g": 109339.14,
-    "silver_spot_kg": 127880.88
-   },
-   {
-    "t": "23:31",
-    "gold_24k_10g": 126458.04,
-    "silver_1kg": 148283.6,
-    "gold_spot_10g": 109963.51,
-    "silver_spot_kg": 128942.26
-   }
-  ],
   "gold_24k_10g": 126458.04,
   "gold_22k_10g": 115835.56,
   "silver_1kg": 148283.6,
   "gold_spot_10g": 109963.51,
   "silver_spot_kg": 128942.26,
   "fetched_at": "2026-12-17T18:01:33+00:00",
+  "source": "xaus.com live"
+ },
+ {
+  "date": "2026-12-18",
+  "alerts": [],
+  "sent": [],
+  "points": [
+   {
+    "t": "00:47",
+    "gold_24k_10g": 126500.31,
+    "silver_1kg": 148213.71,
+    "gold_spot_10g": 110000.27,
+    "silver_spot_kg": 128881.48
+   }
+  ],
+  "gold_24k_10g": 126500.31,
+  "gold_22k_10g": 115874.29,
+  "silver_1kg": 148213.71,
+  "gold_spot_10g": 110000.27,
+  "silver_spot_kg": 128881.48,
+  "fetched_at": "2026-12-17T19:17:43+00:00",
   "source": "xaus.com live"
  }
 ]
